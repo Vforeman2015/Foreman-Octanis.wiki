@@ -3,7 +3,7 @@
 
 **Introduction:**
 
-The following text outlines a proposed experiment to accompany the Octanis rover mission. First, a motivation for this experiment is included. While a motivation section was not specifically requested, I believe that the most effective field scientist will communicate his or her thought process and background information, even when that information is not requested, to ensure that all team members have as much information as possible. I have been concise, knowing that effective communication is key, but felt that I must include the section in order to best represent my skill set. 
+The following text outlines a proposed experiment to accompany the Octanis rover mission being designed and conducted by the student team at EPFL. First, a motivation for this experiment is included. While a motivation section was not specifically requested, I believe that the most effective field scientist will communicate his or her thought process and background information, even when that information is not requested, to ensure that all team members have as much information as possible. I have been concise, knowing that effective communication is key, but felt that I must include the section in order to best represent my skill set. 
 
 The subsequent section defines a hypothesis and provides the specified half page experimental study, at a high level, and defines the experiment objectives. Finally, an equipment list has been included. The experiment and materials should be re-investigated and re-assessed with the full Octanis team once a field scientist has been selected, to ensure that the most amount of scientific value can be captured through this experiment. 
 
