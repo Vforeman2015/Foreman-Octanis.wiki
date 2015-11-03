@@ -1,7 +1,7 @@
 **Octanis Mission Experiment Design Challenge**
 **Candidate: Veronica Foreman** 
 
-**Introduction: **
+**Introduction:**
 
 The following text outlines a proposed experiment to accompany the Octanis rover mission. First, a motivation for this experiment is included. While a motivation section was not specifically requested, I believe that the most effective field scientist will communicate his or her thought process and background information, even when that information is not requested, to ensure that all team members have as much information as possible. I have been concise, knowing that effective communication is key, but felt that I must include the section in order to best represent my skill set. 
 
